@@ -1,1 +1,1 @@
-# # # # # # Welcome to the DiscordBot wiki!
+# Welcome to the DiscordBot wiki!
