@@ -2,7 +2,8 @@
 
 The json command system used by the bot has the following setup:
 
-'''json
+'
+[
   {
     "name": "hello",
     "admin": false,
@@ -15,4 +16,4 @@ The json command system used by the bot has the following setup:
     ]
   }
 ]
-'''
+'
